@@ -1,0 +1,78 @@
+Cart2Insights – Decoding E-Commerce Performance
+
+Project Overview
+
+Cart2Insights is a data analytics project that analyses e-commerce data to 
+understand sales performance, customer behaviour, seller performance, 
+payment methods and delivery performance.
+
+Objectives
+
+- Analyse e-commerce sales and revenue.
+- Understand customer purchasing behaviour.
+- Evaluate seller performance.
+- Analyse payment methods and order status.
+- Study delivery performance and customer reviews.
+- Generate useful business insights and recommendations.
+
+Dataset
+
+This project uses the Brazilian E-Commerce Public Dataset by Olist, containing 9 CSV files related to customers, orders, products, sellers, payments, reviews, items and geolocation.
+
+Technologies Used
+
+- Python
+- Pandas
+- SQLite
+- SQL
+- Streamlit
+- Matplotlib
+- Seaborn
+- Visual Studio Code
+
+Project Workflow
+
+1. Data Loading
+2. Data Exploration
+3. Data Quality Analysis
+4. Data Cleaning
+5. Data Dictionary and ER Diagram
+6. SQLite Database Integration
+7. Feature Engineering
+8. Exploratory Data Analysis (EDA)
+9. Statistical Analysis
+10. SQL Business Queries
+11. Streamlit Dashboard
+12. Business Insights and Recommendations
+
+Dashboard Features
+
+- Business Overview
+- Order Status Analysis
+- Monthly Orders Trend
+- Monthly Revenue Trend
+- Payment Method Analysis
+- Product Category Analysis
+- Seller Performance
+- Delivery Analysis
+- Customer Review Analysis
+- Repeat vs One-Time Customer Analysis
+
+Key Business Insights
+
+The analysis identified differences in customer satisfaction between delayed and on-time deliveries, differences in order value across product categories, and an association between payment methods and order status.
+Customer and seller analysis also helped identify repeat-purchase opportunities and seller performance differences.
+
+How to Run the Project
+
+1. Install the required libraries:
+   "pip install pandas streamlit matplotlib seaborn"
+
+2. Open the project folder in VS Code.
+
+3. Run the Streamlit dashboard:
+   "python -m streamlit run app.py"
+
+Conclusion
+
+This project demonstrates how Python, SQL and data visualisation can be used to analyse e-commerce performance and generate business insights to support decision-making.

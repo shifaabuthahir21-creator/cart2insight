@@ -1,0 +1,31 @@
+Business Insights and Recommendations
+
+1. Delivery Performance and Customer Satisfaction
+
+On-time deliveries received a higher average review score (4.22) than delayed deliveries (2.27). The statistical test also found a significant difference.
+Recommendation: Improve delivery tracking and reduce delivery delays to support customer satisfaction.
+
+2. Product Category Analysis
+
+The ANOVA test found a statistically significant difference in average order value across product categories.
+Recommendation: Use category-wise sales analysis to plan suitable pricing, promotions and marketing strategies.
+
+3. Payment Method and Order Status
+
+The Chi-Square test found a significant association between payment method and order status.
+Recommendation: Monitor payment-method-wise cancellations and failures to identify opportunities to improve the checkout process.
+
+4. Customer Behaviour
+
+The dataset contains 96,096 unique customers. Of these, 2,997 are repeat customers and 93,099 are one-time customers.
+Recommendation: Introduce loyalty rewards, personalised offers and customer retention campaigns.
+
+5. Seller Performance
+
+The top-performing seller generated ₹2,22,776.05 in revenue from 358 unique orders.
+Recommendation: Monitor seller performance and provide support to sellers with lower sales.
+
+6. Revenue and Sales Analysis
+
+Total product revenue was ₹1,35,91,643.70, and the average order value was ₹137.75.
+Recommendation: Use product bundles, cross-selling and suitable offers to increase average order value.
