@@ -1,12 +1,16 @@
-import pandas as pandas
-from sqlalchemy import create_engine
+import sqlite3
 
-engine = create_engine("sqlite:///cart2insights.db")
+conn = sqlite3.connect("cart2insights.db")
+cursor = conn.cursor()
 
-df = pandas.read_sql("SELECT * FROM product_category_name_translation LIMIT 5",engine) 
+cursor.execute("SELECT name FROM sqlite_master WHERE type='table'")
 
-print("column Names:")
-print(df.columns)
+tables = cursor.fetchall()
 
-print("\nData Types:")
-print(df.dtypes)
+print("Tables in Database:")
+for table in tables:
+    print(table[0])
+
+print("Total Tables:", len(tables))
+
+conn.close()
